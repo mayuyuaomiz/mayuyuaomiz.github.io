@@ -677,6 +677,5 @@ header {
 .cat-line { margin: .45rem 0 0; font-size: .92rem; line-height: 1.75; color: #555; }
 .cat-line-en { margin: .25rem 0 0; font-size: .8rem; line-height: 1.6; color: #999; font-style: italic; }
 
-/* --- Yu card: show the complete cover spread on a dark stage --- */
-.cat-card.yu-card .cat-img { background: #16171b; }
-.cat-card.yu-card img { object-fit: contain; padding: 18px 14px; }
+/* --- Yu card: front cover fills the frame like the photo cards --- */
+.cat-card.yu-card img { object-fit: cover; object-position: 50% 26%; }
