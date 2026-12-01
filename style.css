@@ -686,7 +686,7 @@ header {
 .cat-card h3 { margin-top: 1.1rem; margin-bottom: 0; }
 .cat-line { min-height: 3.5em; }
 .cat-line-en { min-height: 3.2em; }
-.statement-band { text-align: center; }
+.statement-band { text-align: center; padding: 4.5rem 0 3.5rem; }
 .statement-band .container::before { content: ""; display: block; width: 44px; height: 1px; background: #c9c2b2; margin: 0 auto 2.2rem; }
 .statement-line { margin: 0; font-size: 1.35rem; line-height: 2; letter-spacing: .04em; color: #191919; }
 .statement-line-en { margin: .8rem 0 0; font-size: .95rem; line-height: 1.7; color: #999; font-style: italic; }
