@@ -679,3 +679,7 @@ header {
 
 /* --- Yu card: front cover fills the frame like the photo cards --- */
 .cat-card.yu-card img { object-fit: cover; object-position: 50% 26%; }
+
+/* --- About statement line (CN + EN) --- */
+#about .about-line { margin: 1.5rem 0 0; font-size: 1.05rem; line-height: 1.9; color: #444; }
+#about .about-line-en { margin: .5rem 0 0; font-size: .92rem; line-height: 1.7; color: #999; font-style: italic; }
